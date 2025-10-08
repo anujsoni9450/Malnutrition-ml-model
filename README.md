@@ -1,10 +1,26 @@
 # Malnutrition-Detection-Project
-This repository is about my Final Year project in Computer Science where I and my team create Machine learning models using both image data and numeric data that is integrated into a mobile based Application so that parents can input details  of their children into the application and they can know whether their child is malnourished or not. A Person has to first input the image of the child and the image processing model runs, if it displays Healthy, then no other further action is required, but if it displays Malnourished, then the person must put in the details of the child such as Age, Gender, Height and Weight to know if the child is Stunted, Wasted, Overwight or underweight.
+This project was developed by **Anuj Soni**, a student of **Electronics and Communication Engineering (ECE)** at **IIIT Bhagalpur**.
 
-This app is just intended to be an aid to parents and guardians to check the health status of the child and not a substitute for professional advice. 
+## 🧠 Project Overview
+The goal of this model is to predict malnutrition risk in children based on basic health inputs. Users can enter:
+- Gender
+- Age (in years)
+- Height (in cm)
+- Weight (in kg)
 
-This can help in early detection of manutrition cases in infants and can then be treated early enough and more efficiently
-.
-The main file with the latest and complete information is the "Oversampling file".
-You can just run it on jupyter note book .
+The model then analyzes the data and returns:
+- **Nutrition Status** (e.g., Not Malnourished)
+- **BMI Calculation**
+- **Model Prediction** (e.g., Stunting, Wasting, Overweight)
+- **Recommended Diet Plan** tailored to the prediction
+
+This tool is designed to help parents and guardians assess the nutritional health of children. It is not a substitute for professional medical advice, but it offers educational insights and actionable suggestions.
+
+## 💻 Technologies Used
+- Python
+- Flask (for web interface)
+- Scikit-learn (ML models)
+- SMOTE and oversampling techniques
+- HTML/CSS for frontend
+
 
