@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Malnutrition Prediction</title>
+  <style>
+    /* Smooth gradient background */
+    body {
+      margin: 0;
+      height: 100vh;
+      background: linear-gradient(135deg, #00c6ff, #0072ff);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    /* Semi-transparent form card */
+    .form-container {
+      background-color: rgba(255, 255, 255, 0.95);
+      padding: 40px 30px;
+      border-radius: 16px;
+      box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+      text-align: center;
+      width: 90%;
+      max-width: 400px;
+      animation: fadeIn 1s ease-out;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(-20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    /* Heading */
+    h2 {
+      color: #004c3f;
+      font-size: 1.9em;
+      font-weight: 700;
+      margin-bottom: 25px;
+    }
+
+    /* Input fields and dropdown */
+    select,
+    input[type="number"] {
+      width: 100%;
+      padding: 12px;
+      margin: 10px 0;
+      border: 1px solid #c8d6e5;
+      border-radius: 8px;
+      font-size: 1em;
+      transition: all 0.3s ease;
+      box-sizing: border-box;
+    }
+
+    select:focus,
+    input[type="number"]:focus {
+      border-color: #0072ff;
+      box-shadow: 0 0 6px rgba(0, 114, 255, 0.3);
+      outline: none;
+    }
+
+    /* Predict button */
+    input[type="submit"] {
+      background-color: #28a745;
+      color: white;
+      padding: 14px;
+      width: 100%;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      font-size: 1.1em;
+      font-weight: 600;
+      margin-top: 8px;
+      transition: background-color 0.3s ease, transform 0.2s ease;
+    }
+
+    input[type="submit"]:hover {
+      background-color: #218838;
+      transform: translateY(-2px);
+    }
+
+    /* Info text below button */
+    .info {
+      margin-top: 18px;
+      font-size: 0.95em;
+      color: #444;
+      line-height: 1.5;
+    }
+
+    /* Responsive adjustments */
+    @media (max-width: 480px) {
+      .form-container {
+        padding: 30px 20px;
+      }
+
+      h2 {
+        font-size: 1.6em;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="form-container">
+    <h2>Malnutrition Prediction</h2>
+    <form action="/Predict" method="get">
+      <select name="Sex" required>
+        <option value="">Select Gender</option>
+        <option value="male">Male</option>
+        <option value="female">Female</option>
+      </select>
+
+      <input type="number" name="Age" placeholder="Age in years" required>
+      <input type="number" name="Height" placeholder="Height (cm)" required>
+      <input type="number" name="Weight" placeholder="Weight (kg)" required>
+
+      <input type="submit" value="Predict">
+    </form>
+
+    <div class="info">
+      Get instant insights on your nutrition status, BMI, and personalized health advice.
+    </div>
+  </div>
+
+</body>
+</html>
